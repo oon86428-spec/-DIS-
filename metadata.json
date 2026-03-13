@@ -1,0 +1,5 @@
+{
+  "name": "圖面資訊擷取工具",
+  "description": "上傳圖目錄照片，自動擷取並轉換為結構化文字格式。",
+  "requestFramePermissions": []
+}
